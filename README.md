@@ -11,7 +11,7 @@
 make build
 ./bin/dnsproxy-linux-amd64 \
   --listen 127.0.0.1:5353 \
-  --upstream-cn 223.5.5.5:53 \
+  --upstream-cn 180.76.76.76:53 \
   --upstream-os 1.1.1.1:53 \
   --cn-dat ./data/cn.dat \
   --geosite ./data/dlc.dat \
@@ -38,7 +38,7 @@ make build
 | 参数 | 说明 |
 |------|------|
 | `--listen` | DNS 监听地址（UDP+TCP），默认 `127.0.0.1:5353` |
-| `--upstream-cn` | 国内 DNS（UDP），默认 `223.5.5.5:53` |
+| `--upstream-cn` | 国内 DNS（UDP），默认 `180.76.76.76:53` |
 | `--upstream-os` | 海外 DNS（UDP），默认 `1.1.1.1:53` |
 | `--cn-dat` | **必填**，`cn.dat` 路径 |
 | `--geosite` | 可选，`dlc.dat` 路径 |
